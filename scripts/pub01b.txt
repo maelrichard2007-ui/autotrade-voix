@@ -1,0 +1,18 @@
+#rate=+3% pitch=+0Hz
+[rate=+5%] Tu passes ta journée à recopier les trades de ton trader…
+[rate=+0% pitch=-2Hz] et tu en rates la moitié ?
+[rate=+0% pitch=+4Hz] Stop !
+[rate=+2% pitch=+2Hz] Voici AutoTrade Copier.
+[rate=+0%] Trois étapes.
+Tu connectes ton Telegram.
+Tu choisis le canal de ton trader.
+Tu connectes ton compte MT5.
+[rate=+0% pitch=+3Hz] Et c'est tout !
+Ton trader poste une position ?
+[pitch=+2Hz] Elle est déjà copiée sur ton compte.
+Une position par TP,
+stop loss compris.
+[rate=+0%] Il dit de fermer ?
+[rate=-2% pitch=+2Hz] C'est fermé.
+[rate=+4% pitch=+2Hz] Essaie gratuitement pendant sept jours !
+[rate=+6% pitch=+4Hz] Tape AutoTrade Copier Bot sur Telegram !
